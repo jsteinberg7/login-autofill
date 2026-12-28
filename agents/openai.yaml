@@ -1,0 +1,4 @@
+interface:
+  display_name: "Login AutoFill"
+  short_description: "Try saved sign-ins before requesting manual help"
+  default_prompt: "Use $login-autofill to sign me in with my saved login without copying my password."
